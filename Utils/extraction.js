@@ -46,7 +46,7 @@ exports.extractTextFromFiles = async (files, api_key) => {
   const contents = [{ role: "user", parts: [...fileParts, { text: promptText }] }];
 
   const response = await ai.models.generateContent({
-    model: "gemini-2.5-flash",
+    model: "gemini-3.5-flash-lite",
     contents: contents,
     config: {
       responseMimeType: "application/json",
