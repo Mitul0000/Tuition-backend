@@ -43,7 +43,7 @@ Respond ONLY with valid JSON in exactly this shape, no extra text, no markdown f
 `;
 
   const response = await ai.models.generateContent({
-    model: "gemini-2.5-flash",
+    model: "gemini-3.5-flash-lite",
     contents: [{ role: "user", parts: [{ text: promptText }] }],
     config: {
       responseMimeType: "application/json",

@@ -50,13 +50,6 @@ exports.extractTextFromFiles = async (files, api_key) => {
     contents: contents,
     config: {
       responseMimeType: "application/json",
-      // Constrains the model's structured output to this exact shape, in
-      // addition to the prompt instructions above. This doesn't guarantee
-      // the "text" strings are free of stray LaTeX backslashes or literal
-      // newlines, but it does eliminate an entire class of malformed output
-      // (extra fields, wrong types, missing keys, commentary around the
-      // JSON) which is why sanitizeJsonText() below still exists as the
-      // second line of defense.
       responseSchema: {
         type: "object",
         properties: {
